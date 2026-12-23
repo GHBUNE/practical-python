@@ -1,0 +1,181 @@
+>>> print('Hello')
+Hello
+>>> (711.25 - 235.14)* 75
+35708.25
+>>> _ * 0.80
+28566.600000000002
+>>> help()
+Welcome to Python 3.12's help utility! If this is your first time using
+Python, you should definitely check out the tutorial at
+https://docs.python.org/3.12/tutorial/.
+
+Enter the name of any module, keyword, or topic to get help on writing
+Python programs and using Python modules.  To get a list of available
+modules, keywords, symbols, or topics, enter "modules", "keywords",
+"symbols", or "topics".
+
+Each module also comes with a one-line summary of what it does; to list
+the modules whose name or summary contain a given string such as "spam",
+enter "modules spam".
+
+To quit this help utility and return to the interpreter,
+enter "q" or "quit".
+*help> abs
+Help on built-in function abs in module builtins:
+
+abs(x, /)
+    Return the absolute value of the argument.
+
+help> modules
+
+Please wait a moment while I gather a list of all available modules...
+
+test_sqlite3: testing with SQLite version 3.45.1
+0.01s - Debugger warning: It seems that frozen modules are being used, which may
+0.00s - make the debugger miss breakpoints. Please pass -Xfrozen_modules=off
+0.00s - to python to disable frozen modules.
+0.00s - Note: Debugging will proceed. Set PYDEVD_DISABLE_FILE_VALIDATION=1 to disable this validation.
+C:\Program Files\Python312\Lib\pkgutil.py:78: DeprecationWarning: `torch.distributed._shard.checkpoint` will be deprecated, use `torch.distributed.checkpoint` instead
+  __import__(info.name)
+C:\Program Files\Python312\Lib\pkgutil.py:78: DeprecationWarning: `torch.distributed._sharded_tensor` will be deprecated, use `torch.distributed._shard.sharded_tensor` instead
+  __import__(info.name)
+C:\Program Files\Python312\Lib\pkgutil.py:78: DeprecationWarning: `torch.distributed._sharding_spec` will be deprecated, use `torch.distributed._shard.sharding_spec` instead
+  __import__(info.name)
+IPython             _xxinterpchannels   idna                sched
+__future__          _xxsubinterpreters  imaplib             secrets
+__hello__           _zoneinfo           imghdr              select
+__phello__          abc                 importlib           selectors
+_abc                aifc                importlib_metadata  setuptools
+_aix_support        antigravity         inspect             shelve
+_ast                argparse            io                  shlex
+_asyncio            array               ipaddress           shutil
+_bisect             ast                 ipykernel           signal
+_blake2             asttokens           ipykernel_launcher  site
+_bz2                asyncio             ipython_pygments_lexers smtplib
+_codecs             atexit              isympy              sndhdr
+_codecs_cn          audioop             itertools           socket
+_codecs_hk          autocommand         jedi                socketserver
+_codecs_iso2022     backports           jinja2              sqlite3
+_codecs_jp          base64              json                sre_compile
+_codecs_kr          bdb                 jupyter             sre_constants
+_codecs_tw          binascii            jupyter_client      sre_parse
+_collections        bisect              jupyter_core        ssl
+_collections_abc    builtins            keyword             stack_data
+_compat_pickle      bz2                 lib2to3             stat
+_compression        cProfile            linecache           statistics
+_contextvars        calendar            locale              string
+_csv                certifi             logging             stringprep
+_ctypes             cgi                 lzma                struct
+_ctypes_test        cgitb               mailbox             subprocess
+_datetime           charset_normalizer  mailcap             sunau
+_decimal            chunk               markupsafe          sv_ttk
+_distutils_hack     cmath               marshal             sympy
+_elementtree        cmd                 math                symtable
+_functools          code                matplotlib_inline   sys
+_hashlib            codecs              mimetypes           sysconfig
+_heapq              codeop              mmap                tabnanny
+_imp                collections         modulefinder        tarfile
+_io                 colorama            more_itertools      telnetlib
+_json               colorsys            mpmath              tempfile
+_locale             comm                msilib              test
+_lsprof             compileall          msvcrt              textwrap
+_lzma               concurrent          multiprocessing     this
+_markupbase         configparser        nest_asyncio2       threading
+_md5                contextlib          netrc               tiktoken
+_msi                contextvars         networkx            time
+_multibytecodec     copy                nntplib             timeit
+_multiprocessing    copyreg             nt                  tkinter
+_opcode             crypt               ntpath              token
+_operator           csv                 nturl2path          tokenize
+_osx_support        ctypes              numbers             tomli
+_overlapped         curses              numpy               tomllib
+_pickle             customtkinter       opcode              torch
+_py_abc             darkdetect          openpyxl            torchgen
+_pydatetime         dataclasses         operator            tornado
+_pydecimal          datetime            optparse            trace
+_pyio               dateutil            os                  traceback
+_pylong             dbm                 packaging           tracemalloc
+_queue              debugpy             pandas              traitlets
+_random             decimal             parso               tty
+_sha1               difflib             pathlib             turtle
+_sha2               dis                 pdb                 turtledemo
+_sha3               doctest             pickle              types
+_signal             email               pickletools         typing
+_sitebuiltins       encodings           pip                 typing_extensions
+_socket             ensurepip           pipes               tzdata
+_sqlite3            enum                pkgutil             unicodedata
+_sre                errno               platform            unittest
+_ssl                et_xmlfile          platformdirs        urllib
+_stat               executing           playwright          urllib3
+_statistics         faulthandler        plistlib            uu
+_string             filecmp             poplib              uuid
+_strptime           fileinput           posixpath           venv
+_struct             filelock            pprint              warnings
+_symtable           fnmatch             profile             wave
+_testbuffer         fractions           prompt_toolkit      wcwidth
+_testcapi           fsspec              pstats              weakref
+_testclinic         ftplib              psutil              webbrowser
+_testconsole        functools           pty                 wheel
+_testimportmultiple functorch           pure_eval           winreg
+_testinternalcapi   gc                  py_compile          winsound
+_testmultiphase     genericpath         pyclbr              wsgiref
+_testsinglephase    getopt              pydoc               xdrlib
+_thread             getpass             pydoc_data          xml
+_threading_local    gettext             pyexpat             xmlrpc
+_tkinter            glob                pygments            xxsubtype
+_tokenize           graphlib            queue               zipapp
+_tracemalloc        greenlet            quopri              zipfile
+_typing             gzip                random              zipimport
+_uuid               hashlib             re                  zipp
+_warnings           heapq               regex               zlib
+_weakref            hmac                reprlib             zmq
+_weakrefset         html                requests            zoneinfo
+_winapi             http                rlcompleter
+_wmi                idlelib             runpy
+
+Enter any module name to get more help.  Or, type "modules spam" to search
+for modules whose name or summary contain the string "spam".
+
+help> urllib
+Help on package urllib:
+
+NAME
+    urllib
+
+MODULE REFERENCE
+    https://docs.python.org/3.12/library/urllib.html
+
+    The following documentation is automatically generated from the Python
+    source files.  It may be incomplete, incorrect or include features that
+    are considered implementation detail and may vary between Python
+    implementations.  When in doubt, consult the module reference at the
+    location listed above.
+
+PACKAGE CONTENTS
+    error
+    parse
+    request
+    response
+    robotparser
+
+FILE
+    c:\program files\python312\lib\urllib\__init__.py
+
+
+>>> x = 50
+>>> print(abs(x))
+50
+>>> print(abs(-x))
+50
+>>> x = 12.2514563
+>>> print( round(x, 2))
+12.25
+>>> print( round(x, 3))
+12.251
+>>> print( round(x, 6))
+12.251456
+>>> print( round(x, -1))
+10.0
+>>> print( round(x, -2))
+0.0
+
